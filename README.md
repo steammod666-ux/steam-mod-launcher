@@ -67,7 +67,7 @@
     <td width="50%" valign="top">
       <h3>Tự động cập nhật & Đa ngôn ngữ (i18n)</h3>
       <ul>
-        <li>Tự động kiểm tra bản phát hành mới từ <code>steammodvn/launcher</code>, xác thực chữ ký <strong>SHA-256</strong> trước khi cài đặt.</li>
+        <li>Tự động kiểm tra bản phát hành mới và xác thực toàn vẹn gói cập nhật trước khi cài đặt.</li>
         <li>Tự cập nhật tại chỗ và khởi động lại sạch sẽ, không cần tải thủ công.</li>
         <li>Chuyển đổi tức thì <strong>Tiếng Việt / English</strong> cho cả cửa sổ ứng dụng lẫn menu khay hệ thống.</li>
       </ul>
@@ -83,9 +83,9 @@ SteamMod cho phép chuyển đổi nhanh giữa nhiều bản port và hồ sơ 
 
 | Bản Port | Phiên bản / Loại | Nền tảng GPU / Ghi chú | Cách thiết lập trong SteamMod |
 | :--- | :---: | :--- | :--- |
-| **VODKA** | `0.7.0` | **RTX / Direct3D 12 + SDL3** — Hỗ trợ chỉnh Đồ họa & Điều khiển trực tiếp | Cài đặt tự động có kiểm tra SHA-256 hoặc dùng offline |
-| **LarpCity (NVIDIA)** | `1.3.1` | Tối ưu cho **GPU NVIDIA** (gói FULL) | Cài đặt tự động có kiểm tra SHA-256 |
-| **LarpCity (AMD)** | `1.3.1` | Tối ưu cho **GPU AMD** (gói FULL) | Cài đặt tự động có kiểm tra SHA-256 |
+| **VODKA** | `0.7.0` | **RTX / Direct3D 12 + SDL3** — Hỗ trợ chỉnh Đồ họa & Điều khiển trực tiếp | Cài đặt tự động hoặc dùng offline |
+| **LarpCity (NVIDIA)** | `1.3.1` | Tối ưu cho **GPU NVIDIA** (gói FULL) | Cài đặt tự động nhanh chóng |
+| **LarpCity (AMD)** | `1.3.1` | Tối ưu cho **GPU AMD** (gói FULL) | Cài đặt tự động nhanh chóng |
 | **VoxMod** | `EXE cục bộ` | Dành cho người dùng có sẵn thư mục Vodka/Larp trên máy | Chọn trực tiếp `vodka.exe` / `larp.exe` |
 | **Darner** | `EXE thử nghiệm` | Khởi chạy trực tiếp với thư mục làm việc là thư mục game | Chọn `darner.exe`, cấu hình riêng trong Darner |
 
@@ -149,16 +149,8 @@ SteamMod cho phép chuyển đổi nhanh giữa nhiều bản port và hồ sơ 
 ## Hướng dẫn nhanh (3 bước)
 
 1. **Tải `SteamMod.exe`** tại trang [Releases mới nhất](https://github.com/steammod666-ux/steam-mod-launcher/releases/latest) và đặt vào một thư mục riêng (ví dụ `D:\SteamMod\SteamMod.exe`).
-2. Mở **SteamMod** → vào **Cài đặt → Thư mục game** để chọn thư mục game đã có sẵn trên máy của bạn.
-3. Vào **Bản port** → chọn **VODKA 0.7.0** (hoặc bản port mong muốn) + hồ sơ **Series S / Series X** → quay lại **Trang chủ** và bấm **Chơi ngay**!
-
-### Kiểm tra tính toàn vẹn tệp tải về (SHA-256)
-
-Mỗi bản phát hành đều đi kèm tệp `SHA256SUMS.txt`. Bạn có thể đối chiếu nhanh bằng PowerShell:
-
-```powershell
-Get-FileHash .\SteamMod.exe -Algorithm SHA256
-```
+2. Mở **SteamMod** → vào **Cài đặt → Thư mục game** để chọn thư mục game đã có sẵn trên máy của bạn hoặc tải trực tiếp trong mục **Tải dữ liệu**.
+3. Vào **Bản port** → chọn **VODKA 0.7.0** (hoặc bản port mong muốn) + bật **Việt Hóa v2.0.0** → quay lại **Trang chủ** và bấm **Chơi ngay**!
 
 ---
 
@@ -167,7 +159,7 @@ Get-FileHash .\SteamMod.exe -Algorithm SHA256
 <details>
 <summary><strong>1. Windows SmartScreen cảnh báo khi mở SteamMod.exe lần đầu?</strong></summary>
 <br />
-Ứng dụng là phần mềm cộng đồng chưa mua chứng chỉ ký số thương mại nên Windows có thể hiển thị hộp thoại bảo vệ. Bạn hãy đối chiếu mã <code>SHA-256</code> trong <code>SHA256SUMS.txt</code> của trang Release trước khi chọn <em>More info → Run anyway</em>.
+Ứng dụng là phần mềm cộng đồng nên Windows có thể hiển thị hộp thoại bảo vệ ở lần chạy đầu tiên. Hãy tải đúng tệp từ trang phát hành chính thức của SteamMod trước khi chọn <em>More info → Run anyway</em>.
 </details>
 
 <details>
