@@ -18,8 +18,8 @@
   <img src="https://img.shields.io/badge/⬇%20TẢI%20NGAY%20STEAMMOD.EXE-Windows%20x64-c3fa65?style=for-the-badge&labelColor=141a2b" height="40" alt="Tải ngay SteamMod.exe" />
 </a>
 &nbsp;
-<a href="https://gta6vietnam.com">
-  <img src="https://img.shields.io/badge/🌐%20WEB%20GTA6VIETNAM-gta6vietnam.com-ff9a76?style=for-the-badge&labelColor=141a2b" height="40" alt="Website GTA6Vietnam" />
+<a href="https://steammod.site">
+  <img src="https://img.shields.io/badge/🌐%20WEB%20STEAMMOD-steammod.site-ff9a76?style=for-the-badge&labelColor=141a2b" height="40" alt="Website SteamMod" />
 </a>
 &nbsp;
 <a href="https://discord.gg/steammod">
@@ -179,12 +179,12 @@ Không. SteamMod chạy hoàn toàn bằng tài khoản Windows thường và l�
 
 ## Cộng đồng & Liên kết
 
-- **Trang chủ GTA6Vietnam**: [https://gta6vietnam.com](https://gta6vietnam.com)
-- **Hướng dẫn & Khắc phục lỗi**: [https://gta6vietnam.com/huong-dan/](https://gta6vietnam.com/huong-dan/)
-- **Bản đồ tương tác Leonida**: [https://gta6vietnam.com/map/](https://gta6vietnam.com/map/)
+- **Trang chủ SteamMod**: [https://steammod.site](https://steammod.site)
+- **Hướng dẫn & Khắc phục lỗi**: [https://steammod.site/#install](https://steammod.site/#install)
+- **Kho Game & Cộng đồng**: [https://steammod.site/games](https://steammod.site/games)
 - **Nhóm Facebook GTA Việt Nam**: [Tham gia nhóm](https://www.facebook.com/share/g/1Gu32Ewt8a/)
 - **Discord Hỗ trợ**: [https://discord.gg/steammod](https://discord.gg/steammod)
-- **Ủng hộ dự án (Donate)**: [https://gta6vietnam.com/donate](https://gta6vietnam.com/donate)
+- **Ủng hộ dự án (Donate)**: [https://steammod.site/#download](https://steammod.site/#download)
 
 ---
 
