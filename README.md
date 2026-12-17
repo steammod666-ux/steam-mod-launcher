@@ -14,9 +14,11 @@
 
 <br />
 
-<a href="https://github.com/steammod666-ux/steam-mod-launcher/releases/latest/download/SteamMod.exe">
-  <img src="https://img.shields.io/badge/⬇%20TẢI%20NGAY%20STEAMMOD.EXE-Windows%20x64-c3fa65?style=for-the-badge&labelColor=141a2b" height="40" alt="Tải ngay SteamMod.exe" />
+<a href="https://github.com/steammod666-ux/steam-mod-launcher/releases/latest/download/SteamMod-Setup.exe">
+  <img src="https://img.shields.io/badge/⬇%20TẢI%20BỘ%20CÀI%20ĐẶT%20STEAMMOD-Windows%20x64-c3fa65?style=for-the-badge&labelColor=141a2b" height="40" alt="Tải bộ cài đặt SteamMod-Setup.exe" />
 </a>
+<br />
+<sub>Hoặc tải <a href="https://github.com/steammod666-ux/steam-mod-launcher/releases/latest/download/SteamMod.exe"><code>SteamMod.exe</code> (Bản Portable)</a></sub>
 &nbsp;
 <a href="https://steammod.site">
   <img src="https://img.shields.io/badge/🌐%20WEB%20STEAMMOD-steammod.site-ff9a76?style=for-the-badge&labelColor=141a2b" height="40" alt="Website SteamMod" />
