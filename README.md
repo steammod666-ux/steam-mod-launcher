@@ -9,7 +9,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/steammod666-ux/steam-mod-launcher?style=for-the-badge&color=c3fa65&labelColor=0b0f1a&label=Phiên%20bản%20mới%20nhất)](https://github.com/steammod666-ux/steam-mod-launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/steammod666-ux/steam-mod-launcher/total?style=for-the-badge&color=ff9a76&labelColor=0b0f1a&label=Lượt%20tải)](https://github.com/steammod666-ux/steam-mod-launcher/releases)
 [![Platform](https://img.shields.io/badge/Windows-x64%20(Win%2010%2F11)-38bdf8?style=for-the-badge&labelColor=0b0f1a&logo=windows11&logoColor=white)](https://github.com/steammod666-ux/steam-mod-launcher/releases/latest)
-[![Engine](https://img.shields.io/badge/Rust%20%2B%20WebView2-Native-f97316?style=for-the-badge&labelColor=0b0f1a&logo=rust&logoColor=white)](#tính-năng-nổi-bật)
+[![Engine](https://img.shields.io/badge/Nh%C3%A2n%20si%C3%AAu%20nh%E1%BA%B9-~4%20MB%20%C2%B7%20Native-f97316?style=for-the-badge&labelColor=0b0f1a)](#tính-năng-nổi-bật)
 [![Language](https://img.shields.io/badge/Ngôn%20ngữ-Tiếng%20Việt%20%7C%20English-a78bfa?style=for-the-badge&labelColor=0b0f1a)](#tính-năng-nổi-bật)
 
 <br />
@@ -43,7 +43,8 @@
       <ul>
         <li>Cửa sổ không viền, <strong>bo góc mượt</strong> theo Windows 11 DWM (hỗ trợ cả Windows 10) cùng thanh tiêu đề tối tùy chỉnh.</li>
         <li>Truy cập nhanh <strong>Web GTA VI</strong>, <strong>Discord hỗ trợ</strong> và <strong>Ủng hộ</strong> ngay trên thanh công cụ.</li>
-        <li>Nhẹ, khởi động tức thì (Rust + WebView2), tự ghi nhận tổng thời gian chơi.</li>
+        <li>Nhân siêu nhẹ nguyên bản (~4 MB) · Khởi động tức thì, tự ghi nhận tổng thời gian chơi.</li>
+        <li>Hệ thống kiểm tra toàn vẹn &amp; bảo vệ dữ liệu độc quyền, tự động phục hồi thông minh khi rớt mạng.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
